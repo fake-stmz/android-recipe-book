@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Recipe Book</string>
+    <string name="ingredients">Ингредиенты</string>
+    <string name="instruction">Инструкция</string>
+    <string name="add_recipe">Добавление рецепта</string>
+    <string name="favorite">Избранное</string>
+    <string name="save">Добавить</string>
+    <string name="cancel">Отмена</string>
 </resources>
